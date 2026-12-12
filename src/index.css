@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Outfit", sans-serif;
+  
+  --color-gold-50: #FAF9F6;
+  --color-gold-100: #F2F0E9;
+  --color-gold-200: #EBE9E1;
+  --color-gold-300: #D4AF37;
+  --color-gold-400: #A68945;
+  --color-gold-500: #8C6D1F;
+  --color-gold-600: #735716;
+  --color-gold-700: #59420E;
+  --color-gold-800: #402E08;
+  --color-gold-900: #2D2926;
+
+  --color-emerald-deep: #FAF9F6;
+  --color-emerald-dark: #F2F0E9;
+  --color-emerald-medium: #EBE9E1;
+  --color-emerald-accent: #D4AF37;
+}
+
+@layer utilities {
+  .text-shadow-gold {
+    text-shadow: 0 1px 4px rgba(140, 109, 31, 0.15);
+  }
+  .gold-shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(140, 109, 31, 0.05) 0%,
+      rgba(212, 175, 55, 0.25) 50%,
+      rgba(140, 109, 31, 0.05) 100%
+    );
+    background-size: 200% 100%;
+    animation: gold-shine 4s infinite linear;
+  }
+  .bg-radial-gradient {
+    background: radial-gradient(circle at center, #FAF9F6 0%, #EBE9E1 100%);
+  }
+}
+
+@keyframes gold-shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Custom gorgeous scrollbar for royal theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #A68945;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8C6D1F;
+}
+

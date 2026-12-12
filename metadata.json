@@ -1,0 +1,6 @@
+{
+  "name": "Shree Ji Jewellers",
+  "description": "Royal and elite 24K Gold Patra jewellery boutique based in Kaithal, offering guaranteed GST bills, certified durability, and PAN India free shipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
